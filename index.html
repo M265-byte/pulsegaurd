@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Wearable Health Monitor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Health Monitoring Dashboard</h1>
+        <p>Family members can check real-time health data</p>
+    </header>
+
+    <div class="container">
+
+        <div class="card">
+            <h2>Heart Rate</h2>
+            <p id="heartRate">-- bpm</p>
+        </div>
+
+        <div class="card">
+            <h2>Body Temperature</h2>
+            <p id="temperature">-- °C</p>
+        </div>
+
+        <div class="card">
+            <h2>Activity Level</h2>
+            <p id="activity">-- steps</p>
+        </div>
+
+        <div class="alert" id="alertBox">
+            All readings are normal
+        </div>
+
+        <button onclick="updateData()">Simulate Data</button>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
